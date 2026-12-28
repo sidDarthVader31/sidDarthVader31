@@ -9,7 +9,7 @@
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=sidDarthVader31&style=for-the-badge&color=0A66C2" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Experience-7%2B%20Years-111827?style=for-the-badge&logo=clockify&logoColor=white" alt="7+ Years"/>
+<img src="https://img.shields.io/badge/Experience-7%2B%20Years-111827?style=for-the-badge&logo=clockify&logoColor=white" alt="9+ Years"/>
 <img src="https://img.shields.io/badge/Based%20in-New%20Delhi-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="New Delhi"/>
 <img src="https://img.shields.io/badge/Open%20to-Opportunities-22C55E?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to opportunities"/>
 
