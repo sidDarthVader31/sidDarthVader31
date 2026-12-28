@@ -35,7 +35,7 @@
 ## About Me
 
 ```text
-Backend engineer × 7+ years
+Backend engineer × 9+ years
 ├── Distributed systems & event-driven architectures
 ├── Cloud-native platforms & data engineering
 ├── Performance · scalability · databases · observability
