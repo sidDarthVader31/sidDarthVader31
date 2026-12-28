@@ -1,7 +1,7 @@
 <!-- Profile README for @sidDarthVader31 — personal brand -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=740&lines=Hi%2C+I'm+Siddharth+Bisht;Senior+Backend+Engineer;Distributed+Systems+%7C+Data+Engineering;Building+systems+that+scale" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=740&lines=Hi%2C+I'm+Siddharth+Bisht;Senior+Backend+Engineer;Distributed+Systems+%9C+Data+Engineering;Building+systems+that+scale" alt="Typing intro" />
 </div>
 
 <br>
